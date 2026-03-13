@@ -1,0 +1,10 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "trekking": "Jungle Trekking",
+    "packages": "Packages",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "trekking": "Trekking Hutan",
+    "packages": "Paket",
+    "contact": "Kontak",
+    "bookNow": "Pesan"
+  }
+}
